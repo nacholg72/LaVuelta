@@ -2,7 +2,7 @@ class Noticias {
     constructor(busqueda) {
         this.busqueda = busqueda;
         this.url = "https://api.thenewsapi.com/v1/news/all";
-        this.apiKey = "CDZGbF2W9LolYOZbIkSV5jZsp0dbPm9wIMRwBH6";
+        this.apiKey = "aCDZGbF2W9LolYOZbIkSV5jZsp0dbPm9wIMRwBH6";
     }
 
     async buscar() {
