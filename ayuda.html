@@ -1,0 +1,145 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Ayuda</title>
+
+    <meta name="author" content="Ignacio Lafuente" />
+    <meta name="description" content="Documento ayuda del proyecto LaVuelta2026" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+
+    <!-- Enlace a las hojas de estilo -->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>
+            <a href="index.html">LaVuelta2026</a>
+        </h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio del proyecto">Inicio</a>
+            <a href="ciclista.html" title="Información sobre el ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo">Equipo</a>
+            <a href="etapa.html" title="Datos de la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la carrera">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos relacionados con la competición">Juegos</a>
+            <a href="ayuda.html" title="Ayuda para usar el sitio" aria-current="page">Ayuda</a>
+        </nav>
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona de administración del proyecto"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li>|</li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Ayuda</h2>
+
+        <section>
+            <h3>Inicio</h3>
+            <p>Página principal del proyecto LaVuelta2026 con el menú general de navegación para acceder a todos los
+                apartados del sitio. Muestra un carrusel con 5 fotografías de La Vuelta obtenidas del servicio web de
+                Flickr, que cambian cada 3 segundos, y debajo una sección de noticias sobre La Vuelta y el equipo Team
+                Visma-Lease a Bike obtenidas del servicio web TheNewsApi.</p>
+        </section>
+
+        <section>
+            <h3>Ciclista</h3>
+            <p>Contiene la información detallada del ciclista Jørgen Nordhagen, con fotografías adaptativas según el
+                dispositivo, reproductor multimedia de vídeo y audio sobre su equipo y su historial de la temporada.</p>
+        </section>
+
+        <section>
+            <h3>Equipo</h3>
+            <p>Muestra los datos principales del equipo Team Visma-Lease a Bike (nombre, código UCI, país, directores
+                deportivos, categoría y enlace a su ficha en la web oficial de La Vuelta), generados mediante JavaScript, y la
+                alineación real de los 8 corredores inscritos en la competición (nombre, dorsal, fecha de nacimiento y
+                nacionalidad), ordenados por dorsal y leídos mediante JavaScript del fichero lavuelta.json.</p>
+        </section>
+
+        <section>
+            <h3>Etapa</h3>
+            <p>Permite seleccionar el archivo XML de la novena etapa de La Vuelta 2026 (etapaEsquema.xml). Al cargarlo, el
+                título pasa a mostrar el número, la salida, la meta y la fecha de la etapa, y se muestran sus datos generales
+                y referencias, las clasificaciones de la etapa, general y general por equipos, sus fotografías, vídeos y
+                podcasts, el gráfico de la altimetría y un mapa dinámico con el recorrido de la etapa y la salida marcada.</p>
+        </section>
+
+        <section>
+            <h3>Meteorología</h3>
+            <p>Muestra la información de la ciudad de salida de la etapa, La Vila Joiosa/Villajoyosa (país, gentilicio,
+                población y coordenadas de su punto central), generada mediante JavaScript, y el tiempo meteorológico actual
+                en la salida (temperatura, sensación térmica, humedad, presión, viento y horas de salida y puesta del sol),
+                obtenido del servicio web OpenWeatherMap.</p>
+        </section>
+
+        <section>
+            <h3>Clasificaciones</h3>
+            <p>Muestra, generadas en el servidor con PHP a partir de la base de datos, las clasificaciones oficiales de
+                La Vuelta 2026 tras la novena etapa: la clasificación de la etapa, la clasificación general individual y la
+                clasificación general por equipos, con la salida, la llegada y la fecha de la etapa.</p>
+        </section>
+
+        <section>
+            <h3>Admin</h3>
+            <p>Zona privada, protegida por usuario y contraseña, a la que se accede con el enlace Admin situado junto al
+                buscador. Permite crear, borrar y reinicializar la base de datos, cargar en ella las etapas (CSV), los
+                equipos y corredores (JSON) y los abandonos (XML), y obtener las clasificaciones de las etapas desde la web
+                oficial de La Vuelta.</p>
+        </section>
+
+        <section>
+            <h3>Juegos</h3>
+            <p>Incluye un formulario interactivo con preguntas sobre el recorrido de la etapa para poner a prueba los
+                conocimientos del usuario. Al pulsar el botón de enviar se corrigen las respuestas mediante JavaScript y se
+                muestra debajo del formulario la puntuación obtenida, junto con la dureza y la descripción indicadas.</p>
+        </section>
+
+        <section>
+            <h3>Menú y buscador</h3>
+            <p>En todas las páginas hay un buscador, debajo de la cabecera y junto al enlace Admin, que resalta en amarillo los textos de la página
+                que coinciden con lo buscado al pulsar la lupa o la tecla Intro. En tabletas y móviles el menú de navegación
+                está oculto y se abre y se cierra con el botón ☰ de la cabecera.</p>
+        </section>
+
+        <section>
+            <h3>Ayuda</h3>
+            <p>Página con la guía de usuario del proyecto LaVuelta2026 que explica el contenido de cada una de las
+                páginas del sitio web.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Ignacio Lafuente</p>
+        <address>
+            <a href="mailto:UO308414@uniovi.es">UO308414@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+
+</html>
